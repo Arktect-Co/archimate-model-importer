@@ -1,25 +1,13 @@
 module.exports = {
   presets: [
     [
-      "@babel/preset-env",
+      '@babel/preset-env',
       {
         targets: {
-          node: "current",
+          node: 'current',
         },
       },
     ],
-    "@babel/preset-typescript",
-  ],
-  plugins: [
-    [
-      "babel-plugin-module-resolver",
-      {
-        root: ["."],
-        alias: {
-          "^@src/(.+)": "./src/\\1",
-          "^@lib/(.+)": "./src/lib/\\1",
-        },
-      },
-    ],
+    '@babel/preset-typescript',
   ],
 };

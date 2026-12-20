@@ -1,6 +1,6 @@
 {
   "name": "@arktect-co/archimate-model-importer",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "In memory Archimate model importer compatible with Archi (.archimate), AOEFF and GRAFICO (distributed Archi file)",
   "author": "diorbert.pereira",
   "main": "dist/lib/index.js",
@@ -11,7 +11,7 @@
   ],
   "repository": "github:Arktect-Co/archimate-model-importer",
   "engines": {
-    "node": ">= 12"
+    "node": ">= 24"
   },
   "scripts": {
     "test": "mocha --require ts-node/register --require tsconfig-paths/register ./__tests__/**/*.test.ts",
@@ -24,7 +24,7 @@
     "@lib": "src/lib"
   },
   "dependencies": {
-    "lodash": "^4.17.20",
+    "lodash": "^4.18.1",
     "uniqid": "^5.0.3",
     "xml2js": "0.5.0"
   },
@@ -39,18 +39,23 @@
     "@types/mocha": "^10.0.1",
     "@types/uniqid": "^5.3.2",
     "@types/xml2js": "^0.4.11",
-    "babel-plugin-module-resolver": "^5.0.0",
     "chai": "^4.2.0",
     "cross-env": "^5.2.0",
     "deep-equal-in-any-order": "^1.0.25",
-    "mocha": "10.1.0",
-    "nodemon": "^2.0.3",
-    "nyc": "^15.1.0",
+    "mocha": "^12.0.3",
+    "nodemon": "^3.1.14",
+    "nyc": "^18.0.0",
     "prettier": "2.8.3",
     "ts-node": "^10.9.1",
     "tsconfig-paths": "^4.2.0",
     "tscpaths": "^0.0.9",
     "typescript": "^5.1.6"
+  },
+  "overrides": {
+    "braces": "^3.0.3",
+    "micromatch": "^4.0.8",
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8"
   },
   "license": "MIT",
   "keywords": [
